@@ -5,3 +5,28 @@ obj/
 *.suo
 devcardresumewithreact.client/node_modules/
 devcardresumewithreact.client/dist/
+# ASP.NET Core
+appsettings.json
+appsettings.*.json
+
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Node / React
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
