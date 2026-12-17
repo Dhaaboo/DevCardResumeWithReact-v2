@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="devcardresumewithreact.client/devcardresumewithreact.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="DevCardResumeWithReact.Server/DevCardResumeWithReact.Server.csproj" />
+</Solution>

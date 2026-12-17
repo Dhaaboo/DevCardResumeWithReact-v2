@@ -1,0 +1,94 @@
+@DevCardResumeWithReact.Server_HostAddress = http://localhost:5107
+
+### OpenAPI document
+GET {{DevCardResumeWithReact.Server_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+### Profile (name, bio, socials, skills)
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/profile
+Accept: application/json
+
+###
+
+### All projects
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/projects
+Accept: application/json
+
+###
+
+### Projects filtered by category (webapp, mobileapp, frontend, backend)
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/projects?category=webapp
+Accept: application/json
+
+###
+
+### One project with its case study
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/projects/project-1
+Accept: application/json
+
+###
+
+### Unknown project (expect 404)
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/projects/does-not-exist
+Accept: application/json
+
+###
+
+### Blog post listing
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/blog
+Accept: application/json
+
+###
+
+### One blog post with body and code sample
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/blog/top-3-javascript-frameworks
+Accept: application/json
+
+###
+
+### Services and pricing
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/services
+Accept: application/json
+
+###
+
+### Resume
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/resume
+Accept: application/json
+
+###
+
+### Testimonials
+GET {{DevCardResumeWithReact.Server_HostAddress}}/api/testimonials
+Accept: application/json
+
+###
+
+### Contact form: valid message (expect 202 Accepted)
+POST {{DevCardResumeWithReact.Server_HostAddress}}/api/contact
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Jane Doe",
+  "email": "jane@example.com",
+  "service": "Standard",
+  "message": "Hi Simon, I would like to discuss a project."
+}
+
+###
+
+### Contact form: invalid input (expect 400 with field errors)
+POST {{DevCardResumeWithReact.Server_HostAddress}}/api/contact
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "J",
+  "email": "not-an-email",
+  "message": "short"
+}
+
+###

@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+devcardresumewithreact.client/node_modules/
+devcardresumewithreact.client/dist/
